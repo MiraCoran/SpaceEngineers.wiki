@@ -17,3 +17,7 @@ to make our creations more likely to survive some rough handling and light comba
 | blast doors | 25% | 25% |
 | steel beams | 25% | 25% |
 | fps cover walls and embrasures | 25% | 25% |
+
+## goliath drills
+
+goliath drills are massive, 3x3x4 size drills used for excavating massive quantities of ore.  they require [exotic tech](https://github.com/MiraCoran/SpaceEngineers/wiki/Technology) components to build.
