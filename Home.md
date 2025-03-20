@@ -1,5 +1,4 @@
-# Welcome to my Space Engineering wiki
+i run a private [Space Engineers](https://store.steampowered.com/app/244850/Space_Engineers/) server.  this repository hosts the server mods and client-side scripts i use there.
 
-this repository hosts tools and information about the private space engineers server i operate.
 
 
