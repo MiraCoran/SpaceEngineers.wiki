@@ -1,6 +1,6 @@
 three new technology levels are available for most items in the game.  these expand on the vanilla game's regular suite of blocks and the newly added prototech parts to offer 2x, 4x, and 8x capabilities to these blocks.  the tiers are based on Sandragos' [Tiered Tech Blocks](https://steamcommunity.com/sharedfiles/filedetails/?id=1682499145) mod.
 
-# Tech Tiers
+## Tech Tiers
 
 vanilla blocks have their base name.  tiered tech blocks have a prefix (_e.g._ "advanced refinery") and require additional, special tech components be used in their construction.
 
@@ -12,7 +12,7 @@ vanilla blocks have their base name.  tiered tech blocks have a prefix (_e.g._ "
 | -- | 6x | ***prototech*** | --            | -- |
 | T3 | 8x | exotic          | exotic tech   | 3 chevrons |
 
-# Tech Components
+## Tech Components
 
 building higher tiered blocks requires a number of corresponding tech components.  components higher than advanced tech require higher tech assemblers and a number of lower-tier components.
 
