@@ -1,4 +1,4 @@
-the nfc core mod encompasses most of the core changes on the server.
+the [NFC Core](https://steamcommunity.com/sharedfiles/filedetails/?id=3432658064) mod encompasses most of the core changes on the server.
 
 ## Features
 
