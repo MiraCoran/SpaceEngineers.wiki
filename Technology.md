@@ -4,7 +4,7 @@ three new technology levels are available for most items in the game.  these exp
 
 vanilla blocks have their base name.  tiered tech blocks have a prefix (_e.g._ "advanced refinery") and require additional, special tech components be used in their construction.
 
-| tier | name | productivity | required component | icon |
+| tier | productivity | name | required component | icon |
 |-|-|-|-|-|
 | -- | 1x | ***vanilla***   | --            | -- |
 | T1 | 2x | advanced        | advanced tech | 1 chevron  |
